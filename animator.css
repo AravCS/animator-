@@ -233,6 +233,56 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
   border-radius: 4px;
   padding: 4px 6px;
 }
+.drawing-control {
+  flex: 1 1 280px;
+}
+.drawing-control select {
+  flex: 1 1 140px;
+}
+.name-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(6, 10, 18, 0.55);
+}
+.name-dialog {
+  width: min(420px, 92vw);
+  padding: 20px 22px 16px;
+  border-radius: 10px;
+  border: 1px solid #3a4a6e;
+  background: rgba(12, 16, 28, 0.96);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+.name-dialog-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #89ddff;
+  margin-bottom: 6px;
+}
+.name-dialog-sub {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: #c8d0e8;
+}
+.name-dialog-input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 14px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #4a4a8a;
+  background: #1a1a2e;
+  color: #e8d8b0;
+  font-size: 14px;
+}
+.name-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
 .control-buttons {
   display: flex;
   flex-wrap: wrap;
